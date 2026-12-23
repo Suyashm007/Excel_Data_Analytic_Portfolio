@@ -10,7 +10,7 @@
 
 **Dataset**
 
-**- Source: Excel workbook**
+**- Source: Decathlon_Data.xlsx**
 
 **- Worksheet: Decathlon\_Clean\_Data**
 
